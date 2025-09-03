@@ -1,0 +1,45 @@
+ALGORITHM CTF
+VAR
+ c,f:FLOAT
+BEGIN
+    read(c);
+    f=(c*9/5)+32;
+    write(f)
+END
+
+ALGORITHM SI and A
+VAR
+    s,r,a:FLOAT
+    p,t:INTEGER
+BEGIN
+ read(r,p,t)
+ s=(p*r*t/100)
+ a=(p+s)
+ write(a)
+END
+
+ALGORITHM AOTH
+VAR
+    a,b,c,s,ar:FLOAT
+BEGIN
+    read(a,b,c)
+    s= (a + b + c) / 2 
+    ar=√(s*(s-a)*(s-b)*(s-c))
+    write(ar)
+END
+
+ALGORITHM algorithm_name
+VAR
+    a,b,c,d,f:FLOAT
+BEGIN
+    IF (score>100 or ) THEN
+        write a
+    ELSE_IF (score>=60 and<=69) THEN
+        write (b)
+    ELSE_IF(score>=50 and <=59) THEN
+    write (c)
+    ELSE_IF(score>=40 and <=49) THEN
+    write(d)
+      
+    END_IF
+END
